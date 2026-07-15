@@ -44,3 +44,7 @@ Before uploading the code, ensure you have the following libraries installed via
 3. Select your ESP32 board and the correct COM port.
 4. Upload the code.
 5. The OLED will briefly show a boot screen and then begin displaying real-time raw particulate readings (PM1.0, PM2.5, and PM10) in µg/m³. Data updates every 2 seconds.
+
+CIRCUIT DIAGRAM :
+
+<img width="1362" height="905" alt="image" src="https://github.com/user-attachments/assets/a3ee75b2-186d-4a5f-85fb-193bc0297bed" />
